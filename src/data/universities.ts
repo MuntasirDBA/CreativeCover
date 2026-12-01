@@ -116,6 +116,7 @@ export const UNIVERSITIES: UniversityPreset[] = [
     code: "MIST",
     name: "Military Institute of Science and Technology (MIST)",
     subtitle: "Mirpur Cantonment, Dhaka-1216, Bangladesh",
+    logoPath: "/logos/bd/MIST.png",
     defaultColor: "#1e3a8a",
     defaultDept: "Department of Computer Science and Engineering (CSE)",
     departments: [
